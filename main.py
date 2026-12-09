@@ -1,7 +1,10 @@
-"""make.fun entry: Four Words, One Room - said out loud, regretted instantly (<=140 chars)."""
+"""make.fun entry: Four Words, One Room.
+
+One line (<=140 chars) actually said out loud to a room, regretted instantly.
+"""
 import os
 
-LINE = "This should be quick."
+LINE = "This should be quick."  # Famous, and fatal, last calm sentence.
 
 def main() -> None:
     assert 1 <= len(LINE) <= 140, len(LINE)
